@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "862649084234",
+    "project_id": "futurecarsmobile",
+    "storage_bucket": "futurecarsmobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:862649084234:android:62155c55dded040981b9b3",
+        "android_client_info": {
+          "package_name": "FutureCars.App"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwCz3bdvxXo4xYA0W2vJc3PN8ZrEEo8rQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:862649084234:android:8efad9bb934a491081b9b3",
+        "android_client_info": {
+          "package_name": "com.example.futurecarsapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwCz3bdvxXo4xYA0W2vJc3PN8ZrEEo8rQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:862649084234:android:5f046f63bbc041dc81b9b3",
+        "android_client_info": {
+          "package_name": "com.example.mamy_futurecarapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwCz3bdvxXo4xYA0W2vJc3PN8ZrEEo8rQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
